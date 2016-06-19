@@ -25,14 +25,27 @@ Stagingされているすべてのファイルの変更をコミットします�
 .gitディレクトリもとってくるので、git initされている状態ですね。
 
 # # git branch
+ブランチを操作します。
+git branch xxx  現在のブランチから新たなブランチxxxを切ります
+git branch --set-upstream-to=origin/xxx xxx  リモートリポジトリ（origin）のxxxを、ローカルのxxxが追跡するようにします
+git branch -d xxx　xxxブランチを消します
 
-# # git checkout
+# # git checkout　ブランチ名
+ブランチを移動します。
+
+# # git merge yyy
+yyyブランチの変更内容を、カレントブランチに取り込みます。
+<fixme>fast-forwardについて語る
 
 # # git fetch
+追跡しているリモートブランチの変更を一覧します
 
 # # git pull
+追跡しているリモートブランチの変更をローカルに反映します。
+ようするに fetch & merge　の動き。
 
 # # git push
+ローカルの変更をリモートリポジトリに反映します。
 
 
 
